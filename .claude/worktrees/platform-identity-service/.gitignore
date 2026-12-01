@@ -1,0 +1,6 @@
+bin/
+node_modules/
+*.log
+.DS_Store
+platform-identity-service/.env
+.claude/settings.json
